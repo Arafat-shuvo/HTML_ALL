@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Forms</title>
+</head>
+<body>
+  <h1>Course Registration</h1>
+  <form action="#" method="get">
+    <p><label for="name">Full name:</label><input id="name" name="name" type="text" required minlength="2"></p>
+    <p><label for="email">Email:</label><input id="email" name="email" type="email" required></p>
+    <p><label for="password">Password:</label><input id="password" name="password" type="password" required minlength="8"></p>
+    <p><label for="age">Age:</label><input id="age" name="age" type="number" min="16" max="100"></p>
+    <p><label for="date">Start date:</label><input id="date" name="date" type="date"></p>
+    <fieldset><legend>Study mode</legend>
+      <label><input type="radio" name="mode" value="online" required> Online</label>
+      <label><input type="radio" name="mode" value="onsite"> On-site</label>
+    </fieldset>
+    <fieldset><legend>Topics of interest</legend>
+      <label><input type="checkbox" name="topics" value="html"> HTML</label>
+      <label><input type="checkbox" name="topics" value="css"> CSS</label>
+    </fieldset>
+    <p><label for="level">Level:</label><select id="level" name="level"><option value="">Choose one</option><option>Beginner</option><option>Intermediate</option></select></p>
+    <p><label for="message">Message:</label><textarea id="message" name="message" rows="4"></textarea></p>
+    <button type="submit">Register</button>
+    <button type="reset">Reset</button>
+  </form>
+  <p>HTML validation improves input quality, but real applications must also validate data on the server.</p>
+</body>
+</html>
